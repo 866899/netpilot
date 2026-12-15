@@ -1,0 +1,6 @@
+/target
+/.scratch
+/screenshots
+**/*.rs.bk
+/.workbuddy
+*.miora
